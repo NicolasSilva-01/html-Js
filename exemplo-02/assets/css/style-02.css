@@ -1,0 +1,51 @@
+boby {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color:aliceblue;
+    margin: 0;
+    padding: 40px;
+}
+
+main {
+    background-color:rgb(65, 64, 64);
+    border-radius: 10px;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    box-shadow:  0 0 10px rgba(179, 177, 177, 0.1);
+}
+
+h1 {
+    color:rgb(255, 255, 255);
+}
+
+p {
+    color:aliceblue
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+    margin: 20px 0;
+    transition: transform 0.5;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
